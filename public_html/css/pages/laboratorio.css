@@ -1,0 +1,190 @@
+.hero-laboratorio {
+    padding: 72px 24px 82px;
+    color: var(--blanco);
+    background: linear-gradient(135deg, rgba(67, 10, 15, 0.96), rgba(110, 16, 22, 0.9)), url('../../assets/img/instalaciones/laboratorio/IMG_9550.jpg') center/cover;
+}
+
+.hero-laboratorio__contenido,
+.laboratorio-contenido {
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+.volver-instalaciones {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 28px;
+    color: rgba(255, 255, 255, 0.88);
+    font-size: 0.9rem;
+}
+
+.volver-instalaciones:hover { color: var(--blanco); }
+
+.eyebrow-laboratorio,
+.etiqueta-seccion {
+    margin-bottom: 10px;
+    color: var(--bordo-claro);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.hero-laboratorio .eyebrow-laboratorio { color: #ffd9b8; }
+
+.hero-laboratorio h1 {
+    max-width: 780px;
+    margin-bottom: 14px;
+    font-size: clamp(2.1rem, 5vw, 3.8rem);
+    line-height: 1.1;
+}
+
+.hero-laboratorio__contenido > p:last-child {
+    max-width: 680px;
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1.06rem;
+}
+
+.laboratorio-contenido { padding: 64px 24px 80px; }
+
+.presentacion-laboratorio {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 46px;
+    align-items: center;
+    margin-bottom: 78px;
+}
+
+.presentacion-laboratorio__texto h2,
+.encabezado-seccion h2 {
+    margin-bottom: 16px;
+    color: var(--texto-oscuro);
+    font-size: clamp(1.7rem, 3vw, 2.5rem);
+    line-height: 1.15;
+}
+
+.presentacion-laboratorio__texto p:not(.etiqueta-seccion),
+.encabezado-seccion > p:last-child {
+    color: #667085;
+    line-height: 1.8;
+}
+
+.presentacion-laboratorio__texto p + p { margin-top: 14px; }
+
+.presentacion-laboratorio__imagen {
+    margin: 0;
+    overflow: hidden;
+    border-radius: 22px;
+    background: var(--blanco);
+    box-shadow: var(--sombra-flote);
+}
+
+.presentacion-laboratorio__imagen img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+}
+
+.presentacion-laboratorio__imagen figcaption {
+    padding: 12px 18px 16px;
+    color: #667085;
+    font-size: 0.84rem;
+}
+
+.galeria-seccion { margin-top: 72px; }
+.encabezado-seccion { max-width: 720px; margin-bottom: 26px; }
+.encabezado-seccion .etiqueta-seccion { margin-bottom: 8px; }
+
+.galeria-laboratorio {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.galeria-laboratorio--espacio { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+.foto-laboratorio {
+    min-width: 0;
+    margin: 0;
+    overflow: hidden;
+    border: 1px solid rgba(110, 16, 22, 0.08);
+    border-radius: 16px;
+    background: var(--blanco);
+    box-shadow: var(--sombra-suave);
+}
+
+.foto-laboratorio img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    transition: transform 0.45s ease;
+}
+
+.foto-laboratorio:hover img { transform: scale(1.04); }
+
+.foto-laboratorio figcaption {
+    display: flex;
+    min-height: 92px;
+    padding: 15px 16px 17px;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.foto-laboratorio figcaption strong { color: var(--texto-oscuro); font-size: 0.98rem; }
+.foto-laboratorio figcaption span { color: #667085; font-size: 0.84rem; line-height: 1.5; }
+
+.subseccion-galeria { margin-top: 42px; }
+.subseccion-galeria h3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+    color: var(--bordo-primario);
+    font-size: 1.35rem;
+}
+
+.subseccion-galeria h3 i { color: var(--bordo-claro); }
+.galeria-seccion--recursos { padding-top: 8px; }
+
+.cierre-laboratorio {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 64px;
+    padding: 22px 26px;
+    border-left: 5px solid var(--bordo-primario);
+    border-radius: 12px;
+    background: #fff7f2;
+    color: #6b4a40;
+}
+
+.cierre-laboratorio i { color: var(--bordo-primario); font-size: 1.4rem; }
+.cierre-laboratorio p { margin: 0; font-size: 0.92rem; line-height: 1.6; }
+
+@media (prefers-reduced-motion: reduce) {
+    [data-aos] {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+    }
+}
+
+@media (max-width: 800px) {
+    .hero-laboratorio { padding: 52px 20px 60px; }
+    .laboratorio-contenido { padding: 46px 18px 60px; }
+    .presentacion-laboratorio { grid-template-columns: 1fr; gap: 28px; margin-bottom: 54px; }
+    .galeria-laboratorio,
+    .galeria-laboratorio--espacio { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .galeria-seccion { margin-top: 52px; }
+}
+
+@media (max-width: 500px) {
+    .hero-laboratorio h1 { font-size: 2rem; }
+    .hero-laboratorio__contenido > p:last-child { font-size: 0.95rem; }
+    .galeria-laboratorio,
+    .galeria-laboratorio--espacio { grid-template-columns: 1fr; }
+    .cierre-laboratorio { align-items: flex-start; padding: 18px; }
+}

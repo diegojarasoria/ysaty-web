@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Error 403 – Acceso Prohibido | Colegio Nacional EMD Ysaty</title>
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #f4f6f9;
+      color: #333333;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .contenedor-error {
+      background-color: #ffffff;
+      max-width: 580px;
+      width: 100%;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      border-top: 6px solid #800000;
+      padding: 45px 35px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .contenedor-error:hover {
+      transform: translateY(-3px);
+    }
+
+    .error__icono {
+      font-size: 3.5rem;
+      color: #800000;
+      margin-bottom: 15px;
+      background: #fdf2f4;
+      width: 90px;
+      height: 90px;
+      line-height: 90px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .error__codigo {
+      font-size: 4.5rem;
+      font-weight: 700;
+      color: #600020;
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+
+    .error__subtitulo {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #800000;
+      margin-bottom: 15px;
+    }
+
+    .error__mensaje {
+      font-size: 1rem;
+      color: #555555;
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+
+    .btn-volver {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 28px;
+      background-color: #800000;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      box-shadow: 0 4px 12px rgba(128, 0, 0, 0.25);
+      transition: all 0.3s ease;
+    }
+
+    .btn-volver:hover {
+      background-color: #a52a2a;
+      box-shadow: 0 6px 16px rgba(165, 42, 42, 0.35);
+      transform: translateY(-2px);
+    }
+
+    .footer-marca {
+      margin-top: 30px;
+      font-size: 0.85rem;
+      color: #888888;
+      border-top: 1px solid #eeeeee;
+      padding-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <div class="contenedor-error">
+    <div class="error__icono">
+      <i class="fa-solid fa-user-shield"></i>
+    </div>
+    <h1 class="error__codigo">403</h1>
+    <h2 class="error__subtitulo">Acceso Restringido ⚠️</h2>
+    <p class="error__mensaje">"Esta sección está reservada y no tenés permisos para visualizarla. Si considerás que es un error, contactá con la administración."</p>
+    <a href="https://ysaty.com.py/" class="btn-volver">
+      <i class="fa-solid fa-house"></i> Volver al inicio
+    </a>
+    <div class="footer-marca">
+      Colegio Nacional EMD Ysaty
+    </div>
+  </div>
+</body>
+</html>

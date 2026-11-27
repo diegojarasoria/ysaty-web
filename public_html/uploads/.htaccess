@@ -1,0 +1,27 @@
+# 1. Desactivar el procesamiento de scripts PHP en toda la carpeta de subidas
+<IfModule mod_php.c>
+    php_flag engine off
+</IfModule>
+<IfModule mod_php7.c>
+    php_flag engine off
+</IfModule>
+<IfModule mod_php8.c>
+    php_flag engine off
+</IfModule>
+
+# 2. Desactivar manejadores CGI / scripts
+Options -ExecCGI -Indexes
+RemoveHandler .php .phtml .php3 .php4 .php5 .php7 .php8 .phps .cgi .pl .py .pyc .pyo
+
+# 3. Forzar que cualquier archivo sospechoso se trate como texto plano y no como ejecutable
+AddType text/plain .php .phtml .php3 .phps
+
+# 4. Bloquear rotundamente la ejecución de cualquier script
+<FilesMatch "(?i)\.(php|phtml|php3|php4|php5|php7|php8|phps|pl|py|jsp|asp|htm|html|sh|cgi)$">
+    Require all denied
+</FilesMatch>
+
+# 5. Permitir exclusivamente archivos multimedia y documentos autorizados
+<FilesMatch "(?i)\.(jpg|jpeg|png|gif|webp|pdf)$">
+    Require all granted
+</FilesMatch>

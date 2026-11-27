@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Bloquear directorios internos del sistema
+Disallow: /includes/
+Disallow: /PHPMailer/
+Disallow: /cgi-bin/
+
+# Ubicación del Mapa del Sitio (Sitemap)
+Sitemap: https://ysaty.com.py/sitemap.xml

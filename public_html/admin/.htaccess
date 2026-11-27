@@ -1,0 +1,6 @@
+DirectoryIndex login.php admin.php index.php
+
+# Impedir que alguien abra auth_admin.php directamente desde el navegador
+<Files "auth_admin.php">
+    Require all denied
+</Files>

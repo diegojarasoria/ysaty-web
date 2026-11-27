@@ -1,0 +1,85 @@
+[09-Sep-2026 20:27:21 UTC] PHP Warning:  Undefined variable $mensaje_estado in /home/ysatyco/public_html/contacto.php on line 84
+[09-Sep-2026 20:31:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mail() in /home/ysatyco/public_html/contacto.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/ysatyco/public_html/contacto.php on line 20
+[09-Sep-2026 20:32:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mail() in /home/ysatyco/public_html/contacto.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/ysatyco/public_html/contacto.php on line 20
+[09-Sep-2026 20:38:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mail() in /home/ysatyco/public_html/contacto.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/ysatyco/public_html/contacto.php on line 20
+[09-Sep-2026 20:40:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mail() in /home/ysatyco/public_html/contacto.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/ysatyco/public_html/contacto.php on line 24
+[17-Sep-2026 23:56:53 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/ysatyco/public_html/index.php on line 4
+[17-Sep-2026 23:56:56 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/ysatyco/public_html/index.php on line 4
+[17-Sep-2026 23:57:04 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/ysatyco/public_html/index.php on line 4
+[17-Sep-2026 23:57:31 UTC] PHP Warning:  mysqli_connect(): (HY000/1044): Access denied for user 'ysatyco_admin'@'localhost' to database 'bd_ysaty' in /home/ysatyco/ysaty_private/config.php on line 22
+[17-Sep-2026 23:57:31 UTC] Ysaty: no se pudo conectar a la base de datos.
+[17-Sep-2026 23:57:33 UTC] PHP Warning:  mysqli_connect(): (HY000/1044): Access denied for user 'ysatyco_admin'@'localhost' to database 'bd_ysaty' in /home/ysatyco/ysaty_private/config.php on line 22
+[17-Sep-2026 23:57:33 UTC] Ysaty: no se pudo conectar a la base de datos.
+[17-Sep-2026 23:57:34 UTC] PHP Warning:  mysqli_connect(): (HY000/1044): Access denied for user 'ysatyco_admin'@'localhost' to database 'bd_ysaty' in /home/ysatyco/ysaty_private/config.php on line 22
+[17-Sep-2026 23:57:34 UTC] Ysaty: no se pudo conectar a la base de datos.
+[17-Sep-2026 23:57:35 UTC] PHP Warning:  mysqli_connect(): (HY000/1044): Access denied for user 'ysatyco_admin'@'localhost' to database 'bd_ysaty' in /home/ysatyco/ysaty_private/config.php on line 22
+[17-Sep-2026 23:57:35 UTC] Ysaty: no se pudo conectar a la base de datos.
+[17-Sep-2026 23:57:43 UTC] PHP Warning:  mysqli_connect(): (HY000/1044): Access denied for user 'ysatyco_admin'@'localhost' to database 'bd_ysaty' in /home/ysatyco/ysaty_private/config.php on line 22
+[17-Sep-2026 23:57:43 UTC] Ysaty: no se pudo conectar a la base de datos.
+[18-Sep-2026 00:09:21 UTC] PHP Warning:  mysqli_connect(): (HY000/1044): Access denied for user 'ysatyco_admin'@'localhost' to database 'bd_ysaty' in /home/ysatyco/ysaty_private/config.php on line 22
+[18-Sep-2026 00:09:21 UTC] Ysaty: no se pudo conectar a la base de datos.
+[18-Sep-2026 00:09:23 UTC] PHP Warning:  mysqli_connect(): (HY000/1044): Access denied for user 'ysatyco_admin'@'localhost' to database 'bd_ysaty' in /home/ysatyco/ysaty_private/config.php on line 22
+[18-Sep-2026 00:09:23 UTC] Ysaty: no se pudo conectar a la base de datos.
+[18-Sep-2026 00:09:30 UTC] PHP Warning:  mysqli_connect(): (HY000/1044): Access denied for user 'ysatyco_admin'@'localhost' to database 'bd_ysaty' in /home/ysatyco/ysaty_private/config.php on line 22
+[18-Sep-2026 00:09:30 UTC] Ysaty: no se pudo conectar a la base de datos.
+[18-Sep-2026 00:12:03 UTC] PHP Warning:  mysqli_connect(): (HY000/1044): Access denied for user 'ysatyco_admin'@'localhost' to database 'bdysaty' in /home/ysatyco/ysaty_private/config.php on line 22
+[18-Sep-2026 00:12:03 UTC] Ysaty: no se pudo conectar a la base de datos.
+[18-Sep-2026 00:12:05 UTC] PHP Warning:  mysqli_connect(): (HY000/1044): Access denied for user 'ysatyco_admin'@'localhost' to database 'bdysaty' in /home/ysatyco/ysaty_private/config.php on line 22
+[18-Sep-2026 00:12:05 UTC] Ysaty: no se pudo conectar a la base de datos.
+[18-Sep-2026 00:12:06 UTC] PHP Warning:  mysqli_connect(): (HY000/1044): Access denied for user 'ysatyco_admin'@'localhost' to database 'bdysaty' in /home/ysatyco/ysaty_private/config.php on line 22
+[18-Sep-2026 00:12:06 UTC] Ysaty: no se pudo conectar a la base de datos.
+[18-Sep-2026 00:18:01 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/ysatyco/public_html/nosotros.php on line 4
+[18-Sep-2026 00:18:03 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/ysatyco/public_html/nosotros.php on line 4
+[18-Sep-2026 00:18:05 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/ysatyco/public_html/nosotros.php on line 4
+[18-Sep-2026 00:19:03 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/ysatyco/public_html/nosotros.php on line 5
+[18-Sep-2026 00:19:04 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/ysatyco/public_html/nosotros.php on line 5
+[18-Sep-2026 00:19:11 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/ysatyco/public_html/nosotros.php on line 5
+[18-Sep-2026 00:20:18 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/ysatyco/public_html/nosotros.php on line 5
+[18-Sep-2026 00:20:18 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/ysatyco/public_html/nosotros.php on line 5
+[18-Sep-2026 00:22:58 UTC] PHP Warning:  Undefined variable $resultado in /home/ysatyco/public_html/noticias.php on line 184
+[18-Sep-2026 00:22:58 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_array(): Argument #1 ($result) must be of type mysqli_result, null given in /home/ysatyco/public_html/noticias.php:184
+Stack trace:
+#0 /home/ysatyco/public_html/noticias.php(184): mysqli_fetch_array(NULL)
+#1 {main}
+  thrown in /home/ysatyco/public_html/noticias.php on line 184
+[18-Sep-2026 00:23:02 UTC] PHP Warning:  Undefined variable $resultado in /home/ysatyco/public_html/noticias.php on line 184
+[18-Sep-2026 00:23:02 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_array(): Argument #1 ($result) must be of type mysqli_result, null given in /home/ysatyco/public_html/noticias.php:184
+Stack trace:
+#0 /home/ysatyco/public_html/noticias.php(184): mysqli_fetch_array(NULL)
+#1 {main}
+  thrown in /home/ysatyco/public_html/noticias.php on line 184
+[21-Sep-2026 21:00:18 UTC] PHP Parse error:  syntax error, unexpected fully qualified name "\vert" in /home/ysatyco/public_html/contacto.php on line 24
+[21-Sep-2026 21:00:33 UTC] PHP Parse error:  syntax error, unexpected fully qualified name "\vert" in /home/ysatyco/public_html/contacto.php on line 24
+[08-Oct-2026 02:30:41 UTC] PHP Parse error:  Unmatched '}' in /home/ysatyco/ysaty_private/config.php on line 41
+[08-Oct-2026 02:30:45 UTC] PHP Parse error:  Unmatched '}' in /home/ysatyco/ysaty_private/config.php on line 41
+[08-Oct-2026 02:30:50 UTC] PHP Parse error:  Unmatched '}' in /home/ysatyco/ysaty_private/config.php on line 41
+[08-Oct-2026 02:30:53 UTC] PHP Parse error:  Unmatched '}' in /home/ysatyco/ysaty_private/config.php on line 41
+[08-Oct-2026 02:31:07 UTC] PHP Parse error:  Unmatched '}' in /home/ysatyco/ysaty_private/config.php on line 41
+[08-Oct-2026 02:31:08 UTC] PHP Parse error:  Unmatched '}' in /home/ysatyco/ysaty_private/config.php on line 41
+[08-Oct-2026 02:31:11 UTC] PHP Parse error:  Unmatched '}' in /home/ysatyco/ysaty_private/config.php on line 41
+[08-Oct-2026 02:31:42 UTC] PHP Parse error:  Unmatched '}' in /home/ysatyco/ysaty_private/config.php on line 41
+[08-Oct-2026 02:32:47 UTC] PHP Parse error:  Unmatched '}' in /home/ysatyco/ysaty_private/config.php on line 41
+[08-Oct-2026 02:32:50 UTC] PHP Parse error:  Unmatched '}' in /home/ysatyco/ysaty_private/config.php on line 41
+[08-Oct-2026 02:32:55 UTC] PHP Parse error:  Unmatched '}' in /home/ysatyco/ysaty_private/config.php on line 41
+[08-Oct-2026 02:33:02 UTC] PHP Parse error:  Unmatched '}' in /home/ysatyco/ysaty_private/config.php on line 41
+[08-Oct-2026 02:34:03 UTC] PHP Parse error:  Unmatched '}' in /home/ysatyco/ysaty_private/config.php on line 41
+[27-Oct-2026 21:36:52 America/Asuncion] PHP Warning:  Undefined variable $titulo_limpio in /home/ysatyco/public_html/articulo.php on line 83
+[27-Oct-2026 21:36:52 America/Asuncion] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ysatyco/public_html/articulo.php on line 83
+[27-Oct-2026 21:36:52 America/Asuncion] PHP Warning:  Undefined variable $titulo_limpio in /home/ysatyco/public_html/articulo.php on line 93
+[27-Oct-2026 21:36:58 America/Asuncion] PHP Warning:  Undefined variable $titulo_limpio in /home/ysatyco/public_html/articulo.php on line 83
+[27-Oct-2026 21:36:58 America/Asuncion] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ysatyco/public_html/articulo.php on line 83
+[27-Oct-2026 21:36:58 America/Asuncion] PHP Warning:  Undefined variable $titulo_limpio in /home/ysatyco/public_html/articulo.php on line 93
+[20-Nov-2026 01:06:23 UTC] PHP Parse error:  syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in /home/ysatyco/public_html/index.php on line 229
+[20-Nov-2026 01:06:34 UTC] PHP Parse error:  syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in /home/ysatyco/public_html/index.php on line 229

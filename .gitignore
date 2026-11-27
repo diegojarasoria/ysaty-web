@@ -1,0 +1,27 @@
+# Credenciales y configuración privada
+ysaty_private/config.php
+.env
+
+# Respaldos reales de base de datos
+*.sql
+!database/schema.sql
+!database/seed_demo.sql
+
+# Archivos del sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs o archivos temporales
+*.log
+error_log
+
+# Contenido multimedia y PDFs cargados en producción
+public_html/assets/img/equipo/
+public_html/assets/img/inicio/
+public_html/assets/img/galeriahistorica/
+public_html/assets/img/justas/galeria/
+public_html/uploads/noticias/
+public_html/uploads/horarios/
+public_html/assets/fichainscripciones/
+public_html/assets/docs/justas/
